@@ -1,0 +1,354 @@
+[1776009143.003][INFO]: Starting ChromeDriver 146.0.7680.165 (4b989da09e15a7dc0de0785cb5ff232aadae3f0f-refs/branch-heads/7680@{#2932}) on port 20045
+[1776009143.004][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1776009143.019][INFO]: ChromeDriver was started successfully on port 20045
+[1776009143.297][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND InitSession {
+   "capabilities": {
+      "firstMatch": [ {
+         "browserName": "chrome",
+         "goog:chromeOptions": {
+            "args": [  ],
+            "extensions": [  ]
+         },
+         "goog:loggingPrefs": {
+            "browser": "ALL",
+            "driver": "ALL"
+         }
+      } ]
+   }
+}
+[1776009143.297][INFO]: Browser search. Trying... C:\Users\USER\.cache\selenium\chromedriver\win64\146.0.7680.165\chrome.exe
+[1776009143.297][INFO]: Browser search. Trying... C:\Users\USER\.cache\selenium\chromedriver\win64\146.0.7680.165\chrome.exe
+[1776009143.297][INFO]: Browser search. Trying... C:\Users\USER\.cache\selenium\chromedriver\win64\146.0.7680.165\chromium.exe
+[1776009143.301][INFO]: Browser search. Trying... C:\Users\USER\AppData\Local\Google\Chrome\Application\chrome.exe
+[1776009143.301][INFO]: Browser search. Trying... C:\Program Files\Google\Chrome\Application\chrome.exe
+[1776009143.301][INFO]: Browser search. Found at  C:\Program Files\Google\Chrome\Application\chrome.exe
+[1776009143.302][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1776009143.303][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1776009143.306][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1776009143.306][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1776009143.309][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\USER\AppData\Local\Temp\scoped_dir11780_1612268469" data:,
+[1776009144.450][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1776009144.470][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "146.0.7680.178",
+      "chrome": {
+         "chromedriverVersion": "146.0.7680.165 (4b989da09e15a7dc0de0785cb5ff232aadae3f0f-refs/branch-heads/7680@{#2932})",
+         "userDataDir": "C:\\Users\\USER\\AppData\\Local\\Temp\\scoped_dir11780_1612268469"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:51182"
+      },
+      "goog:processID": 20872,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "webauthn:extension:minPinLength": true,
+      "webauthn:extension:prf": true,
+      "~~~": "..."
+   },
+   "sessionId": "76dbac35ddd60f552f364f4c9c33a6a5"
+}
+[1776009144.874][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND MaximizeWindow {
+}
+[1776009144.874][INFO]: Waiting for pending navigations...
+[1776009144.885][INFO]: Done waiting for pending navigations. Status: ok
+[1776009144.930][INFO]: Waiting for pending navigations...
+[1776009144.932][INFO]: Done waiting for pending navigations. Status: ok
+[1776009144.932][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE MaximizeWindow {
+   "height": 832,
+   "width": 1552,
+   "x": -7,
+   "y": -7
+}
+[1776009144.941][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND SetTimeouts {
+   "implicit": 30000
+}
+[1776009144.941][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE SetTimeouts
+[1776009144.949][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND Navigate {
+   "url": "https://leetcode.com/"
+}
+[1776009144.949][INFO]: Waiting for pending navigations...
+[1776009144.949][INFO]: Done waiting for pending navigations. Status: ok
+[1776009145.449][INFO]: Waiting for pending navigations...
+[1776009148.784][INFO]: Done waiting for pending navigations. Status: ok
+[1776009148.784][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE Navigate
+[1776009148.791][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetUrl {
+}
+[1776009148.791][INFO]: Waiting for pending navigations...
+[1776009148.792][INFO]: Done waiting for pending navigations. Status: ok
+[1776009148.799][INFO]: Waiting for pending navigations...
+[1776009148.801][INFO]: Done waiting for pending navigations. Status: ok
+[1776009148.801][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetUrl "https://leetcode.com/"
+[1776009148.809][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND Navigate {
+   "url": "https://leetcode.com/problemset/"
+}
+[1776009148.809][INFO]: Waiting for pending navigations...
+[1776009148.810][INFO]: Done waiting for pending navigations. Status: ok
+[1776009149.141][INFO]: Waiting for pending navigations...
+[1776009149.915][INFO]: Done waiting for pending navigations. Status: ok
+[1776009149.915][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE Navigate
+[1776009149.921][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetUrl {
+}
+[1776009149.921][INFO]: Waiting for pending navigations...
+[1776009149.936][INFO]: Done waiting for pending navigations. Status: ok
+[1776009150.027][INFO]: Waiting for pending navigations...
+[1776009150.033][INFO]: Done waiting for pending navigations. Status: ok
+[1776009150.033][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetUrl "https://leetcode.com/problemset/"
+[1776009155.050][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[contains(@class,'ellipsis') and contains(@class,'line-clamp-1')]"
+}
+[1776009155.050][INFO]: Waiting for pending navigations...
+[1776009155.053][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.102][INFO]: Waiting for pending navigations...
+[1776009155.104][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.104][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9097"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9126"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9155"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9184"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9213"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9242"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9271"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9300"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9329"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9358"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9387"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9416"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9445"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9474"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9503"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9532"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9561"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9590"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9619"
+}, "..." ]
+[1776009155.141][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetElementText {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9126"
+}
+[1776009155.141][INFO]: Waiting for pending navigations...
+[1776009155.143][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.188][INFO]: Waiting for pending navigations...
+[1776009155.190][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.190][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetElementText "1. Two Sum"
+[1776009155.207][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetElementText {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9155"
+}
+[1776009155.207][INFO]: Waiting for pending navigations...
+[1776009155.210][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.228][INFO]: Waiting for pending navigations...
+[1776009155.229][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.229][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetElementText "2. Add Two Numbers"
+[1776009155.240][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetElementText {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9184"
+}
+[1776009155.240][INFO]: Waiting for pending navigations...
+[1776009155.242][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.266][INFO]: Waiting for pending navigations...
+[1776009155.268][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.268][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetElementText "3. Longest Substring Without Repeating Characters"
+[1776009155.280][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetElementText {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9213"
+}
+[1776009155.280][INFO]: Waiting for pending navigations...
+[1776009155.282][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.299][INFO]: Waiting for pending navigations...
+[1776009155.301][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.301][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetElementText "4. Median of Two Sorted Arrays"
+[1776009155.310][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetElementText {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9242"
+}
+[1776009155.310][INFO]: Waiting for pending navigations...
+[1776009155.313][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.330][INFO]: Waiting for pending navigations...
+[1776009155.357][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.357][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetElementText "5. Longest Palindromic Substring"
+[1776009155.379][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetElementText {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0A3C0EC052558BF5CA01ADCC9DC0AF0C.e.9126"
+}
+[1776009155.379][INFO]: Waiting for pending navigations...
+[1776009155.380][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.394][INFO]: Waiting for pending navigations...
+[1776009155.395][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.395][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetElementText "1. Two Sum"
+[1776009155.403][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND Navigate {
+   "url": "https://leetcode.com/problemset/"
+}
+[1776009155.403][INFO]: Waiting for pending navigations...
+[1776009155.405][INFO]: Done waiting for pending navigations. Status: ok
+[1776009155.793][INFO]: Waiting for pending navigations...
+[1776009156.193][INFO]: Done waiting for pending navigations. Status: ok
+[1776009156.193][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE Navigate
+[1776009156.201][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[text()='1. Two Sum']"
+}
+[1776009156.201][INFO]: Waiting for pending navigations...
+[1776009156.232][INFO]: Done waiting for pending navigations. Status: ok
+[1776009158.630][INFO]: Waiting for pending navigations...
+[1776009159.025][INFO]: Done waiting for pending navigations. Status: ok
+[1776009159.025][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.A3F239A701A8AACAE11F7CBB835D43B3.e.24098"
+} ]
+[1776009159.031][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND ClickElement {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.A3F239A701A8AACAE11F7CBB835D43B3.e.24098"
+}
+[1776009159.031][INFO]: Waiting for pending navigations...
+[1776009159.066][INFO]: Done waiting for pending navigations. Status: ok
+[1776009159.254][INFO]: Waiting for pending navigations...
+[1776009165.002][INFO]: Done waiting for pending navigations. Status: ok
+[1776009165.002][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE ClickElement
+[1776009165.007][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetUrl {
+}
+[1776009165.008][INFO]: Waiting for pending navigations...
+[1776009165.070][INFO]: Done waiting for pending navigations. Status: ok
+[1776009165.352][INFO]: Waiting for pending navigations...
+[1776009165.423][INFO]: Done waiting for pending navigations. Status: ok
+[1776009165.423][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetUrl "https://leetcode.com/problems/two-sum/description/"
+[1776009165.433][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND Navigate {
+   "url": "https://leetcode.com/problems/two-sum/"
+}
+[1776009165.433][INFO]: Waiting for pending navigations...
+[1776009165.449][INFO]: Done waiting for pending navigations. Status: ok
+[1776009166.387][INFO]: Waiting for pending navigations...
+[1776009168.357][INFO]: Done waiting for pending navigations. Status: ok
+[1776009168.357][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE Navigate
+[1776009173.366][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//*[contains(text(),'Submissions')]"
+}
+[1776009173.366][INFO]: Waiting for pending navigations...
+[1776009173.368][INFO]: Done waiting for pending navigations. Status: ok
+[1776009173.386][INFO]: Waiting for pending navigations...
+[1776009173.388][INFO]: Done waiting for pending navigations. Status: ok
+[1776009173.388][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0BAAE3479A73A752D6A194251BB3AE48.e.34345"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0BAAE3479A73A752D6A194251BB3AE48.e.34346"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0BAAE3479A73A752D6A194251BB3AE48.e.34130"
+} ]
+[1776009173.393][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND ClickElement {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0BAAE3479A73A752D6A194251BB3AE48.e.34346"
+}
+[1776009173.393][INFO]: Waiting for pending navigations...
+[1776009173.395][INFO]: Done waiting for pending navigations. Status: ok
+[1776009173.568][INFO]: Waiting for pending navigations...
+[1776009173.628][INFO]: Done waiting for pending navigations. Status: ok
+[1776009173.628][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE ClickElement
+[1776009176.641][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//*[contains(.,'Register') and contains(.,'Log in')]"
+}
+[1776009176.641][INFO]: Waiting for pending navigations...
+[1776009176.643][INFO]: Done waiting for pending navigations. Status: ok
+[1776009176.681][INFO]: Waiting for pending navigations...
+[1776009176.683][INFO]: Done waiting for pending navigations. Status: ok
+[1776009176.683][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0BAAE3479A73A752D6A194251BB3AE48.e.33982"
+}
+[1776009176.690][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND GetElementText {
+   "id": "f.1F37A8A0DE17E2274A27CA3BCD841A34.d.0BAAE3479A73A752D6A194251BB3AE48.e.33982"
+}
+[1776009176.691][INFO]: Waiting for pending navigations...
+[1776009176.693][INFO]: Done waiting for pending navigations. Status: ok
+[1776009177.129][INFO]: Waiting for pending navigations...
+[1776009177.131][INFO]: Done waiting for pending navigations. Status: ok
+[1776009177.131][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE GetElementText "Problem List\nSubmit\nRegister\nor\nLog in\nPremium\nDescription\nEditorial\nSolutions\nSubmissions\nCode\nTestcase\nTest Result\n🔥 Join LeetCode to Code!\nView your Submission records here\nRegister or Log in..."
+[1776009177.141][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] COMMAND CloseWindow {
+}
+[1776009177.524][INFO]: [76dbac35ddd60f552f364f4c9c33a6a5] RESPONSE CloseWindow [  ]
